@@ -1,0 +1,27 @@
+﻿# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Local model files
+*.gguf
+*.safetensors
+models/
+
+# Runtime and temporary files
+logs/
+temp/
+tmp/
+.cache/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
