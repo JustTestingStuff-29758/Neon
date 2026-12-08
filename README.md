@@ -1,6 +1,14 @@
-#NEON
+NEON
 
 A locally hosted, personalised AI assistant, designed and developed around its user's needs.
+
+"Status" (https://img.shields.io/badge/STATUS-EARLY_DEVELOPMENT-orange)
+"Version" (https://img.shields.io/badge/VERSION-0.0.1-blue)
+"Platform" (https://img.shields.io/badge/PLATFORM-LOCAL-lightgrey)
+
+---
+
+About the project
 
 Neon is a long-term software development project focused on building a capable, adaptable and privacy-oriented AI assistant.
 
@@ -8,13 +16,17 @@ The project brings together local language-model inference, modular software arc
 
 Rather than relying entirely on a preconfigured assistant, Neon is being developed as an independent application with control over its runtime, architecture, memory and behaviour.
 
+---
+
 Project status
 
 Early development | v0.0.1
 
 The initial local runtime is operational. Development is currently focused on establishing a reliable foundation for future functionality.
 
-Features described as planned or experimental are part of the intended development direction and should not be considered implemented.
+«Features described as planned or experimental are part of the intended development direction and should not be considered implemented.»
+
+---
 
 Core objectives
 
@@ -26,18 +38,24 @@ Core objectives
 - Privacy and control: Minimise unnecessary external dependencies and keep data handling local wherever possible.
 - Maintainability: Build a system that can be inspected, tested, modified and expanded over time.
 
+---
+
 Technical foundation
 
 The current development environment includes:
 
-- JavaScript and Node.js
-- llama.cpp for local inference
-- GGUF model format
-- An OpenAI-compatible local inference interface
-- Git and GitHub for version control
-- Visual Studio Code
+Component| Technology
+Programming language| JavaScript
+Runtime| Node.js
+Inference engine| llama.cpp
+Model format| GGUF
+API interface| OpenAI-compatible local API
+Version control| Git / GitHub
+Development environment| Visual Studio Code
 
 The application communicates with the locally hosted inference server through a loopback API endpoint.
+
+---
 
 Planned architecture
 
@@ -52,21 +70,40 @@ Permissions| Control over access to system functions
 Tools| Interaction with approved applications and resources
 Communication| Different interaction profiles and styles
 
+---
+
 Development direction
 
 Neon is intended to evolve incrementally:
 
-1. Foundation: Reliable local inference and a functional application runtime.
-2. Memory: Persistent, contextual and meaning-oriented information management.
-3. Reasoning and interaction: More capable task handling, contextual understanding and tool integration.
-4. Advanced development: Further improvements to adaptability, behavioural modelling and system intelligence.
+01 · Foundation
+
+Reliable local inference and a functional application runtime.
+
+02 · Memory
+
+Persistent, contextual and meaning-oriented information management.
+
+03 · Reasoning and interaction
+
+More capable task handling, contextual understanding and tool integration.
+
+04 · Advanced development
+
+Further improvements to adaptability, behavioural modelling and system intelligence.
 
 The roadmap is evolutionary rather than a fixed release schedule.
 
+---
+
 Development philosophy
 
-Build the capability first. Refine the character over time.
+«Build the capability first. Refine the character over time.»
 
 Neon is not intended to remain a simple chatbot with a customised personality prompt. It is an ongoing exploration of local AI, software engineering, memory architecture and the development of an adaptable personal assistant.
+
+---
+
+Further documentation
 
 For the complete project blueprint, architecture and long-term development direction, see "NEON.md" (NEON.md).
