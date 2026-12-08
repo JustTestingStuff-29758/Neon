@@ -1,16 +1,22 @@
-Changelog
+
+## 2. `CHANGELOG.md`
+
+```markdown
+# NEON
+
+## Changelog
 
 All notable changes to Neon are documented here.
 
 This file records actual development progress, including additions, changes, fixes and removals.
 
-The project is currently in early development. Planned features are documented in "NEON.md" and are not listed as completed changes.
+The project is currently in early development. Planned features are documented in [NEON.md](NEON.md) and are not listed as completed changes.
 
 ---
 
-[0.0.1] - Initial development
+## [0.0.1] - Initial development
 
-Added
+### Added
 
 - Initial Node.js application structure.
 - Basic local inference communication through llama.cpp.
@@ -19,13 +25,13 @@ Added
 - Terminal-based interaction.
 - Initial Git repository and project documentation.
 
-Established
+### Established
 
 - Local-first development direction.
 - Modular application architecture as a long-term design goal.
 - Separation of identity, context, inference and future memory functionality.
 
-Not yet implemented
+### Not yet implemented
 
 - Persistent long-term memory.
 - Semantic memory retrieval.
@@ -37,27 +43,27 @@ Not yet implemented
 
 ---
 
-Development notes
+## Development notes
 
 Future entries should use the following structure:
 
-Added
+### Added
 
 New functionality or components.
 
-Changed
+### Changed
 
 Modifications to existing behaviour or architecture.
 
-Fixed
+### Fixed
 
 Resolved bugs and technical issues.
 
-Removed
+### Removed
 
 Features or components intentionally removed.
 
-Notes
+### Notes
 
 Relevant implementation details, compatibility changes or known limitations.
 
