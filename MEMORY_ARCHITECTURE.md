@@ -1,5 +1,3 @@
-# NEON
-
 ## Memory Architecture and Design Specification
 
 | Document detail | Status |
