@@ -1,46 +1,57 @@
-# NEON
+NEON
 
 A locally hosted, personalised AI assistant, designed and developed around its user's needs.
 
-"Status" (https://img.shields.io/badge/STATUS-EARLY_DEVELOPMENT-orange)
-"Version" (https://img.shields.io/badge/VERSION-0.0.1-blue)
-"Platform" (https://img.shields.io/badge/PLATFORM-LOCAL-lightgrey)
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-EARLY_DEVELOPMENT-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/VERSION-0.0.1-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PLATFORM-LOCAL-lightgrey?style=for-the-badge" />
+</p>---
 
----
-
-About the project
+◈ PROJECT OVERVIEW
 
 Neon is a long-term software development project focused on building a capable, adaptable and privacy-oriented AI assistant.
 
-The project brings together local language-model inference, modular software architecture, contextual memory, controlled system interaction and personalised behaviour. Its objective is to develop an assistant whose underlying systems can be understood, maintained and progressively improved by its developer.
+The project brings together several areas of software engineering:
+
+- Local language-model inference
+- Modular software architecture
+- Contextual and persistent memory
+- Controlled system interaction
+- Personalised behaviour and adaptability
+
+Its objective is to develop an assistant whose underlying systems can be understood, maintained and progressively improved by its developer.
 
 Rather than relying entirely on a preconfigured assistant, Neon is being developed as an independent application with control over its runtime, architecture, memory and behaviour.
 
 ---
 
-Project status
+◈ CURRENT STATUS
 
-Early development | v0.0.1
+Early development · v0.0.1
 
 The initial local runtime is operational. Development is currently focused on establishing a reliable foundation for future functionality.
 
-«Features described as planned or experimental are part of the intended development direction and should not be considered implemented.»
+«Development note
+
+Features described as planned or experimental are part of the intended development direction and should not be considered implemented.»
 
 ---
 
-Core objectives
+◈ CORE OBJECTIVES
 
-- Local AI inference: Run language models directly on the host machine.
-- Modular architecture: Keep inference, identity, memory, context and system interaction independently maintainable.
-- Persistent memory: Retain relevant information across sessions through contextual and semantic retrieval.
-- Adaptability: Allow capabilities and behaviour to evolve through controlled development.
-- System interaction: Introduce governed access to local applications, files and system functions.
-- Privacy and control: Minimise unnecessary external dependencies and keep data handling local wherever possible.
-- Maintainability: Build a system that can be inspected, tested, modified and expanded over time.
+Area| Objective
+Local AI inference| Run language models directly on the host machine.
+Modular architecture| Keep inference, identity, memory, context and system interaction independently maintainable.
+Persistent memory| Retain relevant information across sessions through contextual and semantic retrieval.
+Adaptability| Allow capabilities and behaviour to evolve through controlled development.
+System interaction| Introduce governed access to local applications, files and system functions.
+Privacy and control| Minimise unnecessary external dependencies and keep data handling local wherever possible.
+Maintainability| Build a system that can be inspected, tested, modified and expanded over time.
 
 ---
 
-Technical foundation
+◈ TECHNICAL FOUNDATION
 
 The current development environment includes:
 
@@ -57,53 +68,68 @@ The application communicates with the locally hosted inference server through a 
 
 ---
 
-Planned architecture
+◈ PLANNED ARCHITECTURE
 
-Neon's intended architecture is divided into several independent areas:
+Neon's intended architecture is divided into several independent components.
 
 Component| Responsibility
-Inference| Communication with the local language model
-Identity| Core identity and behavioural configuration
-Context| Construction and management of conversation context
-Memory| Persistent information storage and retrieval
-Permissions| Control over access to system functions
-Tools| Interaction with approved applications and resources
-Communication| Different interaction profiles and styles
+Inference| Communication with the local language model.
+Identity| Core identity and behavioural configuration.
+Context| Construction and management of conversation context.
+Memory| Persistent information storage and retrieval.
+Permissions| Control over access to system functions.
+Tools| Interaction with approved applications and resources.
+Communication| Different interaction profiles and styles.
+
+The separation of these components is intended to make individual systems independently maintainable and replaceable.
 
 ---
 
-Development direction
+◈ DEVELOPMENT ROADMAP
 
-Neon is intended to evolve incrementally:
+The project is intended to evolve through several broad stages.
 
-01 · Foundation
+01 / FOUNDATION
 
-Reliable local inference and a functional application runtime.
+Establish reliable local inference, conversation handling and a functional application runtime.
 
-02 · Memory
+02 / MEMORY
 
-Persistent, contextual and meaning-oriented information management.
+Introduce persistent, contextual and meaning-oriented information management.
 
-03 · Reasoning and interaction
+03 / REASONING & INTERACTION
 
-More capable task handling, contextual understanding and tool integration.
+Expand task handling, contextual understanding, multi-step execution and tool integration.
 
-04 · Advanced development
+04 / ADVANCED DEVELOPMENT
 
-Further improvements to adaptability, behavioural modelling and system intelligence.
+Explore further improvements to adaptability, behavioural modelling, reasoning and system intelligence.
 
-The roadmap is evolutionary rather than a fixed release schedule.
+The roadmap is evolutionary rather than a fixed release schedule. Individual stages may overlap or change as development progresses.
 
 ---
 
-Development philosophy
+◈ DEVELOPMENT PHILOSOPHY
 
 «Build the capability first. Refine the character over time.»
 
-Neon is not intended to remain a simple chatbot with a customised personality prompt. It is an ongoing exploration of local AI, software engineering, memory architecture and the development of an adaptable personal assistant.
+Neon is not intended to remain a simple chatbot with a customised personality prompt.
+
+It is an ongoing exploration of local AI, software engineering, memory architecture and the development of an adaptable personal assistant.
+
+The goal is to build a system that can be understood from the inside, rather than merely used from the outside.
 
 ---
 
-Further documentation
+◈ DOCUMENTATION
 
-For the complete project blueprint, architecture and long-term development direction, see "NEON.md" (NEON.md).
+Document| Description
+"NEON.md" (NEON.md)| Complete project blueprint, architecture, design principles and long-term vision.
+"CHANGELOG.md" (CHANGELOG.md)| Record of actual development changes and version history.
+"Memory Architecture" (docs/MEMORY_ARCHITECTURE.md)| Detailed specification of the planned memory system.
+
+---
+
+<p align="center">
+  <sub>NEON · A personal, local-first AI development project</sub>
+</p>
