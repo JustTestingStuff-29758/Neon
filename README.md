@@ -1,4 +1,4 @@
-NEON
+#NEON
 
 A locally hosted, personalised AI assistant, designed and developed around its user's needs.
 
